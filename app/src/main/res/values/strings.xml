@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppVideo</string>
+    <string name="v_deo_2">Vídeo 2</string>
+    <string name="pausar">Pausar</string>
+    <string name="tela_cheia">Tela Cheia</string>
+    <string name="v_deo_1">Vídeo 1</string>
+</resources>
